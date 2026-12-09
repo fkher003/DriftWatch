@@ -25,7 +25,7 @@ alert_deliveries is the durable local alert sink. OPENED and RESOLVED each have 
 - [x] SQL percentile and pass-rate KPIs use the selected time window. The chart displays up to 60 recent samples with the SLA line and selectable outcomes. Run history uses immutable fixture response, scenario and baseline captures.
 - [x] Contract inspection, Bash cURL generation (jq for two-step flows), and downloadable Vitest/Ajv regression tests. The exported test targets the captured scenario and asserts healthy behavior, so a reproduced regression fails the test.
 - [x] Incident counts and recorded transition payloads, session-filtered SSE with native reconnect, snapshot reconciliation, offline state and retry. Fetching on every probe updates failure counts even when a repeat emits no new incident transition.
-- [x] Vitest covers reproduction tools, JSONPath and cursor handling. PostgreSQL acceptance covers viewer isolation and immutable captures. The end-to-end recruiter flow was exercised locally in Edge against a real PostgreSQL server.
+- [x] Vitest covers reproduction tools, JSONPath and cursor handling. PostgreSQL acceptance covers viewer isolation and immutable captures. The end-to-end interactive demo flow was exercised locally in Edge against a real PostgreSQL server.
 
 ### Local click-through
 
